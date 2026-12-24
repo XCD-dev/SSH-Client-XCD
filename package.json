@@ -74,7 +74,7 @@
     }
   },
   "dependencies": {
-    "ssh2": "^1.16.0"
+    "ssh2": "^2.0.0"
   },
   "devDependencies": {
     "electron": "^42.2.0",
